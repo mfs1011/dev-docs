@@ -4,6 +4,16 @@ Bu qo'llanma dasturchiga serverda kerak bo'ladigan Linux'ni o'rgatadi. Bular: fa
 
 Asos — **Debian va Ubuntu**. Arzon VPS'larning aksariyatida shu ikkisidan biri turadi. Init tizimi — **systemd**.
 
+Boshlashdan oldin — Linux ichida nima bo'layotganining umumiy manzarasi 11,5 daqiqada:
+
+<figure class="video">
+<video controls preload="metadata" playsinline poster="/video/linux/linux-ichiga-sayohat.jpg" src="/video/linux/linux-ichiga-sayohat.mp4">
+<track kind="chapters" srclang="uz" label="Bo'limlar" src="/video/linux/linux-ichiga-sayohat.chapters.vtt" default>
+<track kind="subtitles" srclang="uz" label="O'zbekcha" src="/video/linux/linux-ichiga-sayohat.uz.vtt">
+</video>
+<figcaption>Linux ichiga sayohat: operatsion tizim nima uchun kerak, kernel, jarayonlar, xotira, fayllar, huquqlar, yuklanish, systemd va qobiq.</figcaption>
+</figure>
+
 Qo'llanma ikki muhitda sinaladi:
 
 - **Trenajor** (brauzerda) — Debian 12 + systemd 252, hech narsa o'rnatish shart emas. Tarmog'i yo'q.

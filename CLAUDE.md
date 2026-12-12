@@ -49,6 +49,9 @@ Har bir video generatsiyasida quyidagi xatoliklarga yo'l qo'yish qat'iyan taqiql
    - 0 ta vizual to'qnashuv tasdiqlanmasdan video render qilish yoki PR ochish taqiqlanadi.
 3. **Muqova (Poster) tozaligi:**
    - Markaziy (960, 540) soha pleyerning katta play tugmasi uchun bo'sh qoldiriladi.
+4. **Aniq joylashuv auditi (majburiy):**
+   - Ramka tashqarisidagi yozuv ramkadan ≥ 16 px, ichidagisi chetdan ≥ 8 px, ramkalar orasi ≥ 12 px; terminal balandligi qatorlar sonidan hisoblanadi, `$` taklifi doim oyna ichida.
+   - `video/layout-audit.js` ulanadi va `node ../layout.mjs .` → `buzilishlar: 0` bo'lmaguncha render qilinmaydi. Batafsil: `video/README.md`, 6-qoida.
 
 ## Ish tartibi
 

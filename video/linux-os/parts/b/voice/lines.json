@@ -1,0 +1,2916 @@
+[
+  {
+    "id": "L35",
+    "scene": "huquq",
+    "text": "Huquqlar. Linuxda har bir foydalanuvchining raqami bor — UID. Jarayon kim nomidan ishga tushgan bo‘lsa, o‘sha raqamni olib yuradi.",
+    "show": "Huquqlar. Linuxda har bir foydalanuvchining raqami bor — UID. Jarayon kim nomidan ishga tushgan bo‘lsa, o‘sha raqamni olib yuradi.",
+    "say": "Huquqlar. Linuksda har bir foydalanuvchining raqami bor — Yu-ay-di. Jarayon kim nomidan ishga tushgan bo‘lsa, o‘sha raqamni olib yuradi.",
+    "a0": 0.0,
+    "a1": 8.97,
+    "words": [
+      {
+        "w": "Huquqlar.",
+        "s": 0.0,
+        "e": 0.54
+      },
+      {
+        "w": "Linuksda",
+        "s": 1.26,
+        "e": 1.8
+      },
+      {
+        "w": "har",
+        "s": 1.86,
+        "e": 2.16
+      },
+      {
+        "w": "bir",
+        "s": 2.14,
+        "e": 2.32
+      },
+      {
+        "w": "foydalanuvchining",
+        "s": 2.28,
+        "e": 3.1
+      },
+      {
+        "w": "raqami",
+        "s": 3.08,
+        "e": 3.46
+      },
+      {
+        "w": "bor",
+        "s": 3.44,
+        "e": 3.66
+      },
+      {
+        "w": "—",
+        "s": 3.66,
+        "e": 4.01
+      },
+      {
+        "w": "Yu-ay-di.",
+        "s": 4.08,
+        "e": 4.68
+      },
+      {
+        "w": "Jarayon",
+        "s": 5.42,
+        "e": 5.88
+      },
+      {
+        "w": "kim",
+        "s": 5.92,
+        "e": 6.18
+      },
+      {
+        "w": "nomidan",
+        "s": 6.18,
+        "e": 6.64
+      },
+      {
+        "w": "ishga",
+        "s": 6.6,
+        "e": 6.88
+      },
+      {
+        "w": "tushgan",
+        "s": 6.84,
+        "e": 7.18
+      },
+      {
+        "w": "bo‘lsa,",
+        "s": 7.14,
+        "e": 7.48
+      },
+      {
+        "w": "o‘sha",
+        "s": 7.83,
+        "e": 8.11
+      },
+      {
+        "w": "raqamni",
+        "s": 8.07,
+        "e": 8.49
+      },
+      {
+        "w": "olib",
+        "s": 8.47,
+        "e": 8.69
+      },
+      {
+        "w": "yuradi.",
+        "s": 8.63,
+        "e": 8.97
+      }
+    ]
+  },
+  {
+    "id": "L36",
+    "scene": "huquq",
+    "text": "Har faylning egasi, guruhi va to‘qqizta ruxsat belgisi bor: egasi uchun, guruh uchun va boshqalar uchun — o‘qish, yozish, ishga tushirish: r, w, x.",
+    "show": "Har faylning egasi, guruhi va to‘qqizta ruxsat belgisi bor: egasi uchun, guruh uchun va boshqalar uchun — o‘qish, yozish, ishga tushirish: r, w, x.",
+    "say": "Har faylning egasi, guruhi va to‘qqizta ruxsat belgisi bor: egasi uchun, guruh uchun va boshqalar uchun — o‘qish, yozish, ishga tushirish: ar, dablyu, iks.",
+    "a0": 9.77,
+    "a1": 20.57,
+    "words": [
+      {
+        "w": "Har",
+        "s": 9.77,
+        "e": 9.99
+      },
+      {
+        "w": "faylning",
+        "s": 9.97,
+        "e": 10.45
+      },
+      {
+        "w": "egasi,",
+        "s": 10.47,
+        "e": 10.99
+      },
+      {
+        "w": "guruhi",
+        "s": 11.25,
+        "e": 11.71
+      },
+      {
+        "w": "va",
+        "s": 11.77,
+        "e": 11.91
+      },
+      {
+        "w": "to‘qqizta",
+        "s": 11.95,
+        "e": 12.51
+      },
+      {
+        "w": "ruxsat",
+        "s": 12.47,
+        "e": 12.81
+      },
+      {
+        "w": "belgisi",
+        "s": 12.79,
+        "e": 13.19
+      },
+      {
+        "w": "bor:",
+        "s": 13.15,
+        "e": 13.35
+      },
+      {
+        "w": "egasi",
+        "s": 13.95,
+        "e": 14.35
+      },
+      {
+        "w": "uchun,",
+        "s": 14.33,
+        "e": 14.63
+      },
+      {
+        "w": "guruh",
+        "s": 14.83,
+        "e": 15.17
+      },
+      {
+        "w": "uchun",
+        "s": 15.11,
+        "e": 15.37
+      },
+      {
+        "w": "va",
+        "s": 15.35,
+        "e": 15.49
+      },
+      {
+        "w": "boshqalar",
+        "s": 15.49,
+        "e": 15.99
+      },
+      {
+        "w": "uchun",
+        "s": 15.95,
+        "e": 16.19
+      },
+      {
+        "w": "—",
+        "s": 16.19,
+        "e": 16.54
+      },
+      {
+        "w": "o‘qish,",
+        "s": 16.61,
+        "e": 17.07
+      },
+      {
+        "w": "yozish,",
+        "s": 17.37,
+        "e": 17.85
+      },
+      {
+        "w": "ishga",
+        "s": 18.15,
+        "e": 18.45
+      },
+      {
+        "w": "tushirish:",
+        "s": 18.41,
+        "e": 18.83
+      },
+      {
+        "w": "ar,",
+        "s": 19.31,
+        "e": 19.59
+      },
+      {
+        "w": "dablyu,",
+        "s": 19.81,
+        "e": 20.19
+      },
+      {
+        "w": "iks.",
+        "s": 20.29,
+        "e": 20.57
+      }
+    ]
+  },
+  {
+    "id": "L37",
+    "scene": "huquq",
+    "text": "Jarayon faylni ochmoqchi bo‘lganda kernel tekshiradi. Jarayon fayl egasimi? Unda faqat egasining belgilariga qaraydi. Guruhdanmi? Guruh belgilariga. Aks holda — boshqalarnikiga.",
+    "show": "Jarayon faylni ochmoqchi bo‘lganda kernel tekshiradi. Jarayon fayl egasimi? Unda faqat egasining belgilariga qaraydi. Guruhdanmi? Guruh belgilariga. Aks holda — boshqalarnikiga.",
+    "say": "Jarayon faylni ochmoqchi bo‘lganda koyrnel tekshiradi. Jarayon fayl egasimi? Unda faqat egasining belgilariga qaraydi. Guruhdanmi? Guruh belgilariga. Aks holda — boshqalarnikiga.",
+    "a0": 21.93,
+    "a1": 32.84,
+    "words": [
+      {
+        "w": "Jarayon",
+        "s": 21.93,
+        "e": 22.33
+      },
+      {
+        "w": "faylni",
+        "s": 22.33,
+        "e": 22.74
+      },
+      {
+        "w": "ochmoqchi",
+        "s": 22.68,
+        "e": 23.14
+      },
+      {
+        "w": "bo‘lganda",
+        "s": 23.1,
+        "e": 23.6
+      },
+      {
+        "w": "koyrnel",
+        "s": 23.6,
+        "e": 24.02
+      },
+      {
+        "w": "tekshiradi.",
+        "s": 23.98,
+        "e": 24.5
+      },
+      {
+        "w": "Jarayon",
+        "s": 25.04,
+        "e": 25.46
+      },
+      {
+        "w": "fayl",
+        "s": 25.44,
+        "e": 25.78
+      },
+      {
+        "w": "egasimi?",
+        "s": 25.82,
+        "e": 26.3
+      },
+      {
+        "w": "Unda",
+        "s": 26.68,
+        "e": 26.92
+      },
+      {
+        "w": "faqat",
+        "s": 26.88,
+        "e": 27.2
+      },
+      {
+        "w": "egasining",
+        "s": 27.28,
+        "e": 27.8
+      },
+      {
+        "w": "belgilariga",
+        "s": 27.76,
+        "e": 28.32
+      },
+      {
+        "w": "qaraydi.",
+        "s": 28.28,
+        "e": 28.66
+      },
+      {
+        "w": "Guruhdanmi?",
+        "s": 29.14,
+        "e": 29.7
+      },
+      {
+        "w": "Guruh",
+        "s": 30.12,
+        "e": 30.42
+      },
+      {
+        "w": "belgilariga.",
+        "s": 30.38,
+        "e": 30.96
+      },
+      {
+        "w": "Aks",
+        "s": 31.38,
+        "e": 31.62
+      },
+      {
+        "w": "holda",
+        "s": 31.58,
+        "e": 31.9
+      },
+      {
+        "w": "—",
+        "s": 31.9,
+        "e": 32.02
+      },
+      {
+        "w": "boshqalarnikiga.",
+        "s": 32.02,
+        "e": 32.84
+      }
+    ]
+  },
+  {
+    "id": "L38",
+    "scene": "huquq",
+    "text": "Kerakli belgi yo‘q bo‘lsa, kernel rad etadi: ruxsat yo‘q. Papkada esa x belgisi ichiga kirish huquqini bildiradi.",
+    "show": "Kerakli belgi yo‘q bo‘lsa, kernel rad etadi: ruxsat yo‘q. Papkada esa x belgisi ichiga kirish huquqini bildiradi.",
+    "say": "Kerakli belgi yo‘q bo‘lsa, koyrnel rad etadi: ruxsat yo‘q. Papkada esa iks belgisi ichiga kirish huquqini bildiradi.",
+    "a0": 33.7,
+    "a1": 40.57,
+    "words": [
+      {
+        "w": "Kerakli",
+        "s": 33.7,
+        "e": 34.12
+      },
+      {
+        "w": "belgi",
+        "s": 34.08,
+        "e": 34.4
+      },
+      {
+        "w": "yo‘q",
+        "s": 34.36,
+        "e": 34.58
+      },
+      {
+        "w": "bo‘lsa,",
+        "s": 34.54,
+        "e": 34.88
+      },
+      {
+        "w": "koyrnel",
+        "s": 35.06,
+        "e": 35.52
+      },
+      {
+        "w": "rad",
+        "s": 35.58,
+        "e": 35.8
+      },
+      {
+        "w": "etadi:",
+        "s": 35.8,
+        "e": 36.14
+      },
+      {
+        "w": "ruxsat",
+        "s": 36.38,
+        "e": 36.74
+      },
+      {
+        "w": "yo‘q.",
+        "s": 36.72,
+        "e": 36.94
+      },
+      {
+        "w": "Papkada",
+        "s": 37.49,
+        "e": 37.93
+      },
+      {
+        "w": "esa",
+        "s": 37.91,
+        "e": 38.15
+      },
+      {
+        "w": "iks",
+        "s": 38.29,
+        "e": 38.55
+      },
+      {
+        "w": "belgisi",
+        "s": 38.51,
+        "e": 38.99
+      },
+      {
+        "w": "ichiga",
+        "s": 39.09,
+        "e": 39.43
+      },
+      {
+        "w": "kirish",
+        "s": 39.47,
+        "e": 39.81
+      },
+      {
+        "w": "huquqini",
+        "s": 39.77,
+        "e": 40.17
+      },
+      {
+        "w": "bildiradi.",
+        "s": 40.11,
+        "e": 40.57
+      }
+    ]
+  },
+  {
+    "id": "L39",
+    "scene": "huquq",
+    "text": "root, ya’ni nol raqamli foydalanuvchi, bu tekshiruvlardan o‘tib ketadi. Faqat dasturni ishga tushirish uchun faylda kamida bitta x bo‘lishi shart. Shuning uchun root bilan ehtiyot bo‘lib ishlanadi.",
+    "show": "root, ya’ni nol raqamli foydalanuvchi, bu tekshiruvlardan o‘tib ketadi. Faqat dasturni ishga tushirish uchun faylda kamida bitta x bo‘lishi shart. Shuning uchun root bilan ehtiyot bo‘lib ishlanadi.",
+    "say": "Rut, ya’ni nol raqamli foydalanuvchi, bu tekshiruvlardan o‘tib ketadi. Faqat dasturni ishga tushirish uchun faylda kamida bitta iks bo‘lishi shart. Shuning uchun rut bilan ehtiyot bo‘lib ishlanadi.",
+    "a0": 41.33,
+    "a1": 52.23,
+    "words": [
+      {
+        "w": "Rut,",
+        "s": 41.33,
+        "e": 41.63
+      },
+      {
+        "w": "ya’ni",
+        "s": 41.89,
+        "e": 42.17
+      },
+      {
+        "w": "nol",
+        "s": 42.27,
+        "e": 42.55
+      },
+      {
+        "w": "raqamli",
+        "s": 42.55,
+        "e": 42.95
+      },
+      {
+        "w": "foydalanuvchi,",
+        "s": 42.91,
+        "e": 43.57
+      },
+      {
+        "w": "bu",
+        "s": 43.61,
+        "e": 43.75
+      },
+      {
+        "w": "tekshiruvlardan",
+        "s": 43.75,
+        "e": 44.47
+      },
+      {
+        "w": "o‘tib",
+        "s": 44.51,
+        "e": 44.75
+      },
+      {
+        "w": "ketadi.",
+        "s": 44.69,
+        "e": 45.05
+      },
+      {
+        "w": "Faqat",
+        "s": 45.57,
+        "e": 45.91
+      },
+      {
+        "w": "dasturni",
+        "s": 45.87,
+        "e": 46.33
+      },
+      {
+        "w": "ishga",
+        "s": 46.29,
+        "e": 46.53
+      },
+      {
+        "w": "tushirish",
+        "s": 46.49,
+        "e": 46.87
+      },
+      {
+        "w": "uchun",
+        "s": 46.79,
+        "e": 47.05
+      },
+      {
+        "w": "faylda",
+        "s": 47.05,
+        "e": 47.47
+      },
+      {
+        "w": "kamida",
+        "s": 47.49,
+        "e": 47.93
+      },
+      {
+        "w": "bitta",
+        "s": 47.95,
+        "e": 48.33
+      },
+      {
+        "w": "iks",
+        "s": 48.41,
+        "e": 48.69
+      },
+      {
+        "w": "bo‘lishi",
+        "s": 48.67,
+        "e": 49.05
+      },
+      {
+        "w": "shart.",
+        "s": 49.03,
+        "e": 49.35
+      },
+      {
+        "w": "Shuning",
+        "s": 49.87,
+        "e": 50.13
+      },
+      {
+        "w": "uchun",
+        "s": 50.05,
+        "e": 50.31
+      },
+      {
+        "w": "rut",
+        "s": 50.55,
+        "e": 50.77
+      },
+      {
+        "w": "bilan",
+        "s": 50.75,
+        "e": 51.03
+      },
+      {
+        "w": "ehtiyot",
+        "s": 51.13,
+        "e": 51.55
+      },
+      {
+        "w": "bo‘lib",
+        "s": 51.53,
+        "e": 51.81
+      },
+      {
+        "w": "ishlanadi.",
+        "s": 51.75,
+        "e": 52.23
+      }
+    ]
+  },
+  {
+    "id": "L40",
+    "scene": "drayver",
+    "text": "Qurilma drayverlari. Drayver — kernelning muayyan qurilma tilini biladigan qismi: klaviatura, disk, tarmoq kartasi, videokarta.",
+    "show": "Qurilma drayverlari. Drayver — kernelning muayyan qurilma tilini biladigan qismi: klaviatura, disk, tarmoq kartasi, videokarta.",
+    "say": "Qurilma drayverlari. Drayver — koyrnelning muayyan qurilma tilini biladigan qismi: klaviatura, disk, tarmoq kartasi, videokarta.",
+    "a0": 53.66,
+    "a1": 62.1,
+    "words": [
+      {
+        "w": "Qurilma",
+        "s": 53.66,
+        "e": 54.08
+      },
+      {
+        "w": "drayverlari.",
+        "s": 54.04,
+        "e": 54.68
+      },
+      {
+        "w": "Drayver",
+        "s": 55.42,
+        "e": 55.86
+      },
+      {
+        "w": "—",
+        "s": 55.86,
+        "e": 56.1
+      },
+      {
+        "w": "koyrnelning",
+        "s": 56.1,
+        "e": 56.72
+      },
+      {
+        "w": "muayyan",
+        "s": 56.68,
+        "e": 57.16
+      },
+      {
+        "w": "qurilma",
+        "s": 57.16,
+        "e": 57.54
+      },
+      {
+        "w": "tilini",
+        "s": 57.5,
+        "e": 57.82
+      },
+      {
+        "w": "biladigan",
+        "s": 57.76,
+        "e": 58.22
+      },
+      {
+        "w": "qismi:",
+        "s": 58.2,
+        "e": 58.5
+      },
+      {
+        "w": "klaviatura,",
+        "s": 58.88,
+        "e": 59.58
+      },
+      {
+        "w": "disk,",
+        "s": 59.84,
+        "e": 60.26
+      },
+      {
+        "w": "tarmoq",
+        "s": 60.38,
+        "e": 60.78
+      },
+      {
+        "w": "kartasi,",
+        "s": 60.78,
+        "e": 61.3
+      },
+      {
+        "w": "videokarta.",
+        "s": 61.46,
+        "e": 62.1
+      }
+    ]
+  },
+  {
+    "id": "L41",
+    "scene": "drayver",
+    "text": "Tugmani bosganingizda qurilma protsessorga uzilish signalini yuboradi. Protsessor qilayotgan ishini bir lahza to‘xtatib, kernelga beradi.",
+    "show": "Tugmani bosganingizda qurilma protsessorga uzilish signalini yuboradi. Protsessor qilayotgan ishini bir lahza to‘xtatib, kernelga beradi.",
+    "say": "Tugmani bosganingizda qurilma protsessorga uzilish signalini yuboradi. Protsessor qilayotgan ishini bir lahza to‘xtatib, koyrnelga beradi.",
+    "a0": 62.7,
+    "a1": 69.79,
+    "words": [
+      {
+        "w": "Tugmani",
+        "s": 62.7,
+        "e": 63.1
+      },
+      {
+        "w": "bosganingizda",
+        "s": 63.06,
+        "e": 63.76
+      },
+      {
+        "w": "qurilma",
+        "s": 63.76,
+        "e": 64.16
+      },
+      {
+        "w": "protsessorga",
+        "s": 64.14,
+        "e": 64.8
+      },
+      {
+        "w": "uzilish",
+        "s": 64.86,
+        "e": 65.24
+      },
+      {
+        "w": "signalini",
+        "s": 65.2,
+        "e": 65.74
+      },
+      {
+        "w": "yuboradi.",
+        "s": 65.7,
+        "e": 66.16
+      },
+      {
+        "w": "Protsessor",
+        "s": 66.52,
+        "e": 67.08
+      },
+      {
+        "w": "qilayotgan",
+        "s": 67.08,
+        "e": 67.61
+      },
+      {
+        "w": "ishini",
+        "s": 67.57,
+        "e": 67.85
+      },
+      {
+        "w": "bir",
+        "s": 67.87,
+        "e": 68.07
+      },
+      {
+        "w": "lahza",
+        "s": 68.03,
+        "e": 68.35
+      },
+      {
+        "w": "to‘xtatib,",
+        "s": 68.31,
+        "e": 68.79
+      },
+      {
+        "w": "koyrnelga",
+        "s": 68.93,
+        "e": 69.47
+      },
+      {
+        "w": "beradi.",
+        "s": 69.41,
+        "e": 69.79
+      }
+    ]
+  },
+  {
+    "id": "L42",
+    "scene": "drayver",
+    "text": "Drayver bosilgan tugmani o‘qiydi, kernel esa uni kutayotgan dasturga yetkazadi. Keyin protsessor to‘xtagan joyidan davom etadi.",
+    "show": "Drayver bosilgan tugmani o‘qiydi, kernel esa uni kutayotgan dasturga yetkazadi. Keyin protsessor to‘xtagan joyidan davom etadi.",
+    "say": "Drayver bosilgan tugmani o‘qiydi, koyrnel esa uni kutayotgan dasturga yetkazadi. Keyin protsessor to‘xtagan joyidan davom etadi.",
+    "a0": 70.41,
+    "a1": 77.49,
+    "words": [
+      {
+        "w": "Drayver",
+        "s": 70.41,
+        "e": 70.87
+      },
+      {
+        "w": "bosilgan",
+        "s": 70.85,
+        "e": 71.35
+      },
+      {
+        "w": "tugmani",
+        "s": 71.33,
+        "e": 71.71
+      },
+      {
+        "w": "o‘qiydi,",
+        "s": 71.69,
+        "e": 72.07
+      },
+      {
+        "w": "koyrnel",
+        "s": 72.39,
+        "e": 72.81
+      },
+      {
+        "w": "esa",
+        "s": 72.77,
+        "e": 73.01
+      },
+      {
+        "w": "uni",
+        "s": 73.23,
+        "e": 73.45
+      },
+      {
+        "w": "kutayotgan",
+        "s": 73.41,
+        "e": 73.97
+      },
+      {
+        "w": "dasturga",
+        "s": 73.95,
+        "e": 74.43
+      },
+      {
+        "w": "yetkazadi.",
+        "s": 74.39,
+        "e": 74.93
+      },
+      {
+        "w": "Keyin",
+        "s": 75.35,
+        "e": 75.65
+      },
+      {
+        "w": "protsessor",
+        "s": 75.63,
+        "e": 76.17
+      },
+      {
+        "w": "to‘xtagan",
+        "s": 76.15,
+        "e": 76.61
+      },
+      {
+        "w": "joyidan",
+        "s": 76.55,
+        "e": 76.93
+      },
+      {
+        "w": "davom",
+        "s": 76.89,
+        "e": 77.23
+      },
+      {
+        "w": "etadi.",
+        "s": 77.17,
+        "e": 77.49
+      }
+    ]
+  },
+  {
+    "id": "L43",
+    "scene": "tarmoq",
+    "text": "Tarmoq. Dastur uchun tarmoq ham faylga o‘xshaydi: u soket ochadi va unga yozadi.",
+    "show": "Tarmoq. Dastur uchun tarmoq ham faylga o‘xshaydi: u soket ochadi va unga yozadi.",
+    "say": "Tarmoq. Dastur uchun tarmoq ham faylga o‘xshaydi: u soket ochadi va unga yozadi.",
+    "a0": 78.59,
+    "a1": 84.16,
+    "words": [
+      {
+        "w": "Tarmoq.",
+        "s": 78.59,
+        "e": 79.03
+      },
+      {
+        "w": "Dastur",
+        "s": 79.87,
+        "e": 80.27
+      },
+      {
+        "w": "uchun",
+        "s": 80.21,
+        "e": 80.47
+      },
+      {
+        "w": "tarmoq",
+        "s": 80.49,
+        "e": 80.93
+      },
+      {
+        "w": "ham",
+        "s": 80.87,
+        "e": 81.11
+      },
+      {
+        "w": "faylga",
+        "s": 81.07,
+        "e": 81.49
+      },
+      {
+        "w": "o‘xshaydi:",
+        "s": 81.45,
+        "e": 81.89
+      },
+      {
+        "w": "u",
+        "s": 82.35,
+        "e": 82.45
+      },
+      {
+        "w": "soket",
+        "s": 82.5,
+        "e": 82.94
+      },
+      {
+        "w": "ochadi",
+        "s": 82.94,
+        "e": 83.32
+      },
+      {
+        "w": "va",
+        "s": 83.32,
+        "e": 83.46
+      },
+      {
+        "w": "unga",
+        "s": 83.56,
+        "e": 83.82
+      },
+      {
+        "w": "yozadi.",
+        "s": 83.78,
+        "e": 84.16
+      }
+    ]
+  },
+  {
+    "id": "L44",
+    "scene": "tarmoq",
+    "text": "Kernel ma’lumotni paketlarga bo‘ladi, har biriga manzil va port yozadi, drayver esa tarmoq kartasi orqali jo‘natadi. Kelgan paketni kernel portiga qarab kerakli jarayonga yetkazadi.",
+    "show": "Kernel ma’lumotni paketlarga bo‘ladi, har biriga manzil va port yozadi, drayver esa tarmoq kartasi orqali jo‘natadi. Kelgan paketni kernel portiga qarab kerakli jarayonga yetkazadi.",
+    "say": "Koyrnel ma’lumotni paketlarga bo‘ladi, har biriga manzil va port yozadi, drayver esa tarmoq kartasi orqali jo‘natadi. Kelgan paketni koyrnel portiga qarab kerakli jarayonga yetkazadi.",
+    "a0": 84.74,
+    "a1": 95.58,
+    "words": [
+      {
+        "w": "Koyrnel",
+        "s": 84.74,
+        "e": 85.16
+      },
+      {
+        "w": "ma’lumotni",
+        "s": 85.12,
+        "e": 85.68
+      },
+      {
+        "w": "paketlarga",
+        "s": 85.66,
+        "e": 86.24
+      },
+      {
+        "w": "bo‘ladi,",
+        "s": 86.2,
+        "e": 86.58
+      },
+      {
+        "w": "har",
+        "s": 86.82,
+        "e": 87.04
+      },
+      {
+        "w": "biriga",
+        "s": 87.0,
+        "e": 87.3
+      },
+      {
+        "w": "manzil",
+        "s": 87.32,
+        "e": 87.78
+      },
+      {
+        "w": "va",
+        "s": 87.76,
+        "e": 87.9
+      },
+      {
+        "w": "port",
+        "s": 87.96,
+        "e": 88.28
+      },
+      {
+        "w": "yozadi,",
+        "s": 88.24,
+        "e": 88.62
+      },
+      {
+        "w": "drayver",
+        "s": 88.96,
+        "e": 89.38
+      },
+      {
+        "w": "esa",
+        "s": 89.34,
+        "e": 89.58
+      },
+      {
+        "w": "tarmoq",
+        "s": 89.8,
+        "e": 90.22
+      },
+      {
+        "w": "kartasi",
+        "s": 90.2,
+        "e": 90.6
+      },
+      {
+        "w": "orqali",
+        "s": 90.54,
+        "e": 90.9
+      },
+      {
+        "w": "jo‘natadi.",
+        "s": 90.86,
+        "e": 91.34
+      },
+      {
+        "w": "Kelgan",
+        "s": 92.08,
+        "e": 92.48
+      },
+      {
+        "w": "paketni",
+        "s": 92.48,
+        "e": 92.94
+      },
+      {
+        "w": "koyrnel",
+        "s": 92.92,
+        "e": 93.32
+      },
+      {
+        "w": "portiga",
+        "s": 93.46,
+        "e": 93.92
+      },
+      {
+        "w": "qarab",
+        "s": 93.9,
+        "e": 94.2
+      },
+      {
+        "w": "kerakli",
+        "s": 94.2,
+        "e": 94.64
+      },
+      {
+        "w": "jarayonga",
+        "s": 94.6,
+        "e": 95.1
+      },
+      {
+        "w": "yetkazadi.",
+        "s": 95.08,
+        "e": 95.58
+      }
+    ]
+  },
+  {
+    "id": "L45",
+    "scene": "yuklanish",
+    "text": "Endi kompyuter qanday yonishini ko‘raylik. Tok berilganda avval anakartadagi dastur — UEFI yoki BIOS — apparatni tekshiradi va yuklovchini topadi, masalan GRUB.",
+    "show": "Endi kompyuter qanday yonishini ko‘raylik. Tok berilganda avval anakartadagi dastur — UEFI yoki BIOS — apparatni tekshiradi va yuklovchini topadi, masalan GRUB.",
+    "say": "Endi kompyuter qanday yonishini ko‘raylik. Tok berilganda avval anakartadagi dastur — Yu-i-ef-ay yoki Bayos — apparatni tekshiradi va yuklovchini topadi, masalan Grab.",
+    "a0": 97.06,
+    "a1": 107.97,
+    "words": [
+      {
+        "w": "Endi",
+        "s": 97.06,
+        "e": 97.34
+      },
+      {
+        "w": "kompyuter",
+        "s": 97.63,
+        "e": 98.11
+      },
+      {
+        "w": "qanday",
+        "s": 98.13,
+        "e": 98.49
+      },
+      {
+        "w": "yonishini",
+        "s": 98.45,
+        "e": 98.87
+      },
+      {
+        "w": "ko‘raylik.",
+        "s": 98.81,
+        "e": 99.25
+      },
+      {
+        "w": "Tok",
+        "s": 99.95,
+        "e": 100.19
+      },
+      {
+        "w": "berilganda",
+        "s": 100.15,
+        "e": 100.77
+      },
+      {
+        "w": "avval",
+        "s": 100.87,
+        "e": 101.21
+      },
+      {
+        "w": "anakartadagi",
+        "s": 101.21,
+        "e": 101.91
+      },
+      {
+        "w": "dastur",
+        "s": 101.87,
+        "e": 102.29
+      },
+      {
+        "w": "—",
+        "s": 102.29,
+        "e": 102.64
+      },
+      {
+        "w": "Yu-i-ef-ay",
+        "s": 102.69,
+        "e": 103.47
+      },
+      {
+        "w": "yoki",
+        "s": 103.41,
+        "e": 103.91
+      },
+      {
+        "w": "Bayos",
+        "s": 104.07,
+        "e": 104.53
+      },
+      {
+        "w": "—",
+        "s": 104.53,
+        "e": 104.79
+      },
+      {
+        "w": "apparatni",
+        "s": 104.79,
+        "e": 105.27
+      },
+      {
+        "w": "tekshiradi",
+        "s": 105.23,
+        "e": 105.73
+      },
+      {
+        "w": "va",
+        "s": 105.73,
+        "e": 105.87
+      },
+      {
+        "w": "yuklovchini",
+        "s": 105.97,
+        "e": 106.55
+      },
+      {
+        "w": "topadi,",
+        "s": 106.49,
+        "e": 106.87
+      },
+      {
+        "w": "masalan",
+        "s": 107.09,
+        "e": 107.51
+      },
+      {
+        "w": "Grab.",
+        "s": 107.65,
+        "e": 107.97
+      }
+    ]
+  },
+  {
+    "id": "L46",
+    "scene": "yuklanish",
+    "text": "GRUB kernelni xotiraga yuklaydi. Kernel apparatni sozlaydi, drayverlarni ishga tushiradi, ildiz fayl tizimini ulaydi va birinchi jarayonni boshlaydi.",
+    "show": "GRUB kernelni xotiraga yuklaydi. Kernel apparatni sozlaydi, drayverlarni ishga tushiradi, ildiz fayl tizimini ulaydi va birinchi jarayonni boshlaydi.",
+    "say": "Grab koyrnelni xotiraga yuklaydi. Koyrnel apparatni sozlaydi, drayverlarni ishga tushiradi, ildiz fayl tizimini ulaydi va birinchi jarayonni boshlaydi.",
+    "a0": 108.79,
+    "a1": 117.24,
+    "words": [
+      {
+        "w": "Grab",
+        "s": 108.79,
+        "e": 109.05
+      },
+      {
+        "w": "koyrnelni",
+        "s": 109.09,
+        "e": 109.57
+      },
+      {
+        "w": "xotiraga",
+        "s": 109.57,
+        "e": 110.03
+      },
+      {
+        "w": "yuklaydi.",
+        "s": 109.99,
+        "e": 110.43
+      },
+      {
+        "w": "Koyrnel",
+        "s": 110.91,
+        "e": 111.31
+      },
+      {
+        "w": "apparatni",
+        "s": 111.33,
+        "e": 111.81
+      },
+      {
+        "w": "sozlaydi,",
+        "s": 111.77,
+        "e": 112.35
+      },
+      {
+        "w": "drayverlarni",
+        "s": 112.62,
+        "e": 113.32
+      },
+      {
+        "w": "ishga",
+        "s": 113.28,
+        "e": 113.6
+      },
+      {
+        "w": "tushiradi,",
+        "s": 113.56,
+        "e": 114.02
+      },
+      {
+        "w": "ildiz",
+        "s": 114.28,
+        "e": 114.64
+      },
+      {
+        "w": "fayl",
+        "s": 114.62,
+        "e": 114.98
+      },
+      {
+        "w": "tizimini",
+        "s": 114.94,
+        "e": 115.36
+      },
+      {
+        "w": "ulaydi",
+        "s": 115.36,
+        "e": 115.74
+      },
+      {
+        "w": "va",
+        "s": 115.7,
+        "e": 115.86
+      },
+      {
+        "w": "birinchi",
+        "s": 115.92,
+        "e": 116.32
+      },
+      {
+        "w": "jarayonni",
+        "s": 116.28,
+        "e": 116.8
+      },
+      {
+        "w": "boshlaydi.",
+        "s": 116.76,
+        "e": 117.24
+      }
+    ]
+  },
+  {
+    "id": "L47",
+    "scene": "yuklanish",
+    "text": "Bugungi distributivlarning ko‘pchiligida bu birinchi jarayon — systemd.",
+    "show": "Bugungi distributivlarning ko‘pchiligida bu birinchi jarayon — systemd.",
+    "say": "Bugungi distributivlarning ko‘pchiligida bu birinchi jarayon — sistem-di.",
+    "a0": 117.86,
+    "a1": 121.32,
+    "words": [
+      {
+        "w": "Bugungi",
+        "s": 117.86,
+        "e": 118.24
+      },
+      {
+        "w": "distributivlarning",
+        "s": 118.22,
+        "e": 119.14
+      },
+      {
+        "w": "ko‘pchiligida",
+        "s": 119.08,
+        "e": 119.7
+      },
+      {
+        "w": "bu",
+        "s": 119.68,
+        "e": 119.84
+      },
+      {
+        "w": "birinchi",
+        "s": 119.84,
+        "e": 120.2
+      },
+      {
+        "w": "jarayon",
+        "s": 120.16,
+        "e": 120.58
+      },
+      {
+        "w": "—",
+        "s": 120.58,
+        "e": 120.8
+      },
+      {
+        "w": "sistem-di.",
+        "s": 120.8,
+        "e": 121.32
+      }
+    ]
+  },
+  {
+    "id": "L48",
+    "scene": "systemd",
+    "text": "systemd — PID 1, hamma jarayonlarning boshlig‘i. Uning ishi — qolgan hamma narsani to‘g‘ri tartibda ishga tushirish va kuzatib turish.",
+    "show": "systemd — PID 1, hamma jarayonlarning boshlig‘i. Uning ishi — qolgan hamma narsani to‘g‘ri tartibda ishga tushirish va kuzatib turish.",
+    "say": "Sistem-di — Pi-ay-di 1, hamma jarayonlarning boshlig‘i. Uning ishi — qolgan hamma narsani to‘g‘ri tartibda ishga tushirish va kuzatib turish.",
+    "a0": 121.96,
+    "a1": 130.39,
+    "words": [
+      {
+        "w": "Sistem-di",
+        "s": 121.96,
+        "e": 122.44
+      },
+      {
+        "w": "—",
+        "s": 122.44,
+        "e": 122.64
+      },
+      {
+        "w": "Pi-ay-di",
+        "s": 122.64,
+        "e": 123.2
+      },
+      {
+        "w": "1,",
+        "s": 123.26,
+        "e": 123.48
+      },
+      {
+        "w": "hamma",
+        "s": 123.86,
+        "e": 124.18
+      },
+      {
+        "w": "jarayonlarning",
+        "s": 124.16,
+        "e": 124.88
+      },
+      {
+        "w": "boshlig‘i.",
+        "s": 124.84,
+        "e": 125.3
+      },
+      {
+        "w": "Uning",
+        "s": 125.78,
+        "e": 126.08
+      },
+      {
+        "w": "ishi",
+        "s": 126.08,
+        "e": 126.36
+      },
+      {
+        "w": "—",
+        "s": 126.36,
+        "e": 126.68
+      },
+      {
+        "w": "qolgan",
+        "s": 126.68,
+        "e": 127.08
+      },
+      {
+        "w": "hamma",
+        "s": 127.08,
+        "e": 127.46
+      },
+      {
+        "w": "narsani",
+        "s": 127.45,
+        "e": 127.89
+      },
+      {
+        "w": "to‘g‘ri",
+        "s": 127.87,
+        "e": 128.21
+      },
+      {
+        "w": "tartibda",
+        "s": 128.17,
+        "e": 128.61
+      },
+      {
+        "w": "ishga",
+        "s": 128.59,
+        "e": 128.87
+      },
+      {
+        "w": "tushirish",
+        "s": 128.83,
+        "e": 129.29
+      },
+      {
+        "w": "va",
+        "s": 129.49,
+        "e": 129.65
+      },
+      {
+        "w": "kuzatib",
+        "s": 129.71,
+        "e": 130.13
+      },
+      {
+        "w": "turish.",
+        "s": 130.07,
+        "e": 130.39
+      }
+    ]
+  },
+  {
+    "id": "L49",
+    "scene": "systemd",
+    "text": "U har narsani unit deb ataydi: servis, taymer, soket, ulanish nuqtasi. Har unitda u nimaga bog‘liqligi yoziladi: masalan, veb-server tarmoq tayyor bo‘lgandan keyin ishga tushadi.",
+    "show": "U har narsani unit deb ataydi: servis, taymer, soket, ulanish nuqtasi. Har unitda u nimaga bog‘liqligi yoziladi: masalan, veb-server tarmoq tayyor bo‘lgandan keyin ishga tushadi.",
+    "say": "U har narsani yunit deb ataydi: servis, taymer, soket, ulanish nuqtasi. Har yunitda u nimaga bog‘liqligi yoziladi: masalan, veb-server tarmoq tayyor bo‘lgandan keyin ishga tushadi.",
+    "a0": 131.09,
+    "a1": 143.54,
+    "words": [
+      {
+        "w": "U",
+        "s": 131.09,
+        "e": 131.19
+      },
+      {
+        "w": "har",
+        "s": 131.25,
+        "e": 131.51
+      },
+      {
+        "w": "narsani",
+        "s": 131.51,
+        "e": 131.97
+      },
+      {
+        "w": "yunit",
+        "s": 131.99,
+        "e": 132.37
+      },
+      {
+        "w": "deb",
+        "s": 132.33,
+        "e": 132.55
+      },
+      {
+        "w": "ataydi:",
+        "s": 132.51,
+        "e": 132.87
+      },
+      {
+        "w": "servis,",
+        "s": 133.39,
+        "e": 133.93
+      },
+      {
+        "w": "taymer,",
+        "s": 134.13,
+        "e": 134.69
+      },
+      {
+        "w": "soket,",
+        "s": 134.91,
+        "e": 135.43
+      },
+      {
+        "w": "ulanish",
+        "s": 135.67,
+        "e": 136.07
+      },
+      {
+        "w": "nuqtasi.",
+        "s": 136.03,
+        "e": 136.49
+      },
+      {
+        "w": "Har",
+        "s": 137.15,
+        "e": 137.43
+      },
+      {
+        "w": "yunitda",
+        "s": 137.39,
+        "e": 137.89
+      },
+      {
+        "w": "u",
+        "s": 138.17,
+        "e": 138.27
+      },
+      {
+        "w": "nimaga",
+        "s": 138.31,
+        "e": 138.69
+      },
+      {
+        "w": "bog‘liqligi",
+        "s": 138.69,
+        "e": 139.33
+      },
+      {
+        "w": "yoziladi:",
+        "s": 139.25,
+        "e": 139.79
+      },
+      {
+        "w": "masalan,",
+        "s": 140.25,
+        "e": 140.71
+      },
+      {
+        "w": "veb-server",
+        "s": 140.87,
+        "e": 141.51
+      },
+      {
+        "w": "tarmoq",
+        "s": 141.49,
+        "e": 141.91
+      },
+      {
+        "w": "tayyor",
+        "s": 141.87,
+        "e": 142.25
+      },
+      {
+        "w": "bo‘lgandan",
+        "s": 142.21,
+        "e": 142.72
+      },
+      {
+        "w": "keyin",
+        "s": 142.7,
+        "e": 143.0
+      },
+      {
+        "w": "ishga",
+        "s": 142.96,
+        "e": 143.22
+      },
+      {
+        "w": "tushadi.",
+        "s": 143.18,
+        "e": 143.54
+      }
+    ]
+  },
+  {
+    "id": "L50",
+    "scene": "systemd",
+    "text": "systemd bog‘liqliklar xaritasini tuzadi va bir-biriga bog‘liq bo‘lmagan unitlarni parallel yoqadi. Shuning uchun tizim tez yonadi.",
+    "show": "systemd bog‘liqliklar xaritasini tuzadi va bir-biriga bog‘liq bo‘lmagan unitlarni parallel yoqadi. Shuning uchun tizim tez yonadi.",
+    "say": "Sistem-di bog‘liqliklar xaritasini tuzadi va bir-biriga bog‘liq bo‘lmagan yunitlarni parallel yoqadi. Shuning uchun tizim tez yonadi.",
+    "a0": 144.28,
+    "a1": 151.42,
+    "words": [
+      {
+        "w": "Sistem-di",
+        "s": 144.28,
+        "e": 144.8
+      },
+      {
+        "w": "bog‘liqliklar",
+        "s": 144.82,
+        "e": 145.48
+      },
+      {
+        "w": "xaritasini",
+        "s": 145.44,
+        "e": 146.0
+      },
+      {
+        "w": "tuzadi",
+        "s": 145.96,
+        "e": 146.38
+      },
+      {
+        "w": "va",
+        "s": 146.62,
+        "e": 146.76
+      },
+      {
+        "w": "bir-biriga",
+        "s": 146.78,
+        "e": 147.24
+      },
+      {
+        "w": "bog‘liq",
+        "s": 147.22,
+        "e": 147.62
+      },
+      {
+        "w": "bo‘lmagan",
+        "s": 147.58,
+        "e": 148.06
+      },
+      {
+        "w": "yunitlarni",
+        "s": 148.04,
+        "e": 148.6
+      },
+      {
+        "w": "parallel",
+        "s": 148.58,
+        "e": 149.06
+      },
+      {
+        "w": "yoqadi.",
+        "s": 149.04,
+        "e": 149.44
+      },
+      {
+        "w": "Shuning",
+        "s": 149.98,
+        "e": 150.28
+      },
+      {
+        "w": "uchun",
+        "s": 150.22,
+        "e": 150.48
+      },
+      {
+        "w": "tizim",
+        "s": 150.5,
+        "e": 150.82
+      },
+      {
+        "w": "tez",
+        "s": 150.82,
+        "e": 151.08
+      },
+      {
+        "w": "yonadi.",
+        "s": 151.06,
+        "e": 151.42
+      }
+    ]
+  },
+  {
+    "id": "L51",
+    "scene": "systemd",
+    "text": "Servis yiqilsa, systemd buni darhol sezadi va sozlamaga ko‘ra qayta ishga tushiradi. Hamma servislarning loglarini esa jurnal bir joyga yig‘adi.",
+    "show": "Servis yiqilsa, systemd buni darhol sezadi va sozlamaga ko‘ra qayta ishga tushiradi. Hamma servislarning loglarini esa jurnal bir joyga yig‘adi.",
+    "say": "Servis yiqilsa, sistem-di buni darhol sezadi va sozlamaga ko‘ra qayta ishga tushiradi. Hamma servislarning loglarini esa jurnal bir joyga yig‘adi.",
+    "a0": 152.06,
+    "a1": 160.85,
+    "words": [
+      {
+        "w": "Servis",
+        "s": 152.06,
+        "e": 152.48
+      },
+      {
+        "w": "yiqilsa,",
+        "s": 152.5,
+        "e": 153.04
+      },
+      {
+        "w": "sistem-di",
+        "s": 153.3,
+        "e": 153.78
+      },
+      {
+        "w": "buni",
+        "s": 153.78,
+        "e": 154.0
+      },
+      {
+        "w": "darhol",
+        "s": 154.0,
+        "e": 154.46
+      },
+      {
+        "w": "sezadi",
+        "s": 154.46,
+        "e": 154.92
+      },
+      {
+        "w": "va",
+        "s": 154.96,
+        "e": 155.1
+      },
+      {
+        "w": "sozlamaga",
+        "s": 155.12,
+        "e": 155.68
+      },
+      {
+        "w": "ko‘ra",
+        "s": 155.64,
+        "e": 155.9
+      },
+      {
+        "w": "qayta",
+        "s": 155.9,
+        "e": 156.22
+      },
+      {
+        "w": "ishga",
+        "s": 156.2,
+        "e": 156.46
+      },
+      {
+        "w": "tushiradi.",
+        "s": 156.42,
+        "e": 156.84
+      },
+      {
+        "w": "Hamma",
+        "s": 157.53,
+        "e": 157.89
+      },
+      {
+        "w": "servislarning",
+        "s": 157.89,
+        "e": 158.57
+      },
+      {
+        "w": "loglarini",
+        "s": 158.53,
+        "e": 159.07
+      },
+      {
+        "w": "esa",
+        "s": 159.03,
+        "e": 159.29
+      },
+      {
+        "w": "jurnal",
+        "s": 159.57,
+        "e": 160.03
+      },
+      {
+        "w": "bir",
+        "s": 160.03,
+        "e": 160.21
+      },
+      {
+        "w": "joyga",
+        "s": 160.17,
+        "e": 160.51
+      },
+      {
+        "w": "yig‘adi.",
+        "s": 160.47,
+        "e": 160.85
+      }
+    ]
+  },
+  {
+    "id": "L52",
+    "scene": "qobiq",
+    "text": "Va nihoyat, qobiq. Terminal — bu shunchaki oyna. Uning ichida qobiq dasturi ishlaydi, masalan bash.",
+    "show": "Va nihoyat, qobiq. Terminal — bu shunchaki oyna. Uning ichida qobiq dasturi ishlaydi, masalan bash.",
+    "say": "Va nihoyat, qobiq. Terminal — bu shunchaki oyna. Uning ichida qobiq dasturi ishlaydi, masalan bash.",
+    "a0": 161.59,
+    "a1": 168.59,
+    "words": [
+      {
+        "w": "Va",
+        "s": 161.59,
+        "e": 161.71
+      },
+      {
+        "w": "nihoyat,",
+        "s": 161.69,
+        "e": 162.23
+      },
+      {
+        "w": "qobiq.",
+        "s": 162.45,
+        "e": 162.83
+      },
+      {
+        "w": "Terminal",
+        "s": 163.47,
+        "e": 164.01
+      },
+      {
+        "w": "—",
+        "s": 164.01,
+        "e": 164.16
+      },
+      {
+        "w": "bu",
+        "s": 163.99,
+        "e": 164.15
+      },
+      {
+        "w": "shunchaki",
+        "s": 164.21,
+        "e": 164.71
+      },
+      {
+        "w": "oyna.",
+        "s": 164.83,
+        "e": 165.13
+      },
+      {
+        "w": "Uning",
+        "s": 165.69,
+        "e": 165.97
+      },
+      {
+        "w": "ichida",
+        "s": 165.93,
+        "e": 166.25
+      },
+      {
+        "w": "qobiq",
+        "s": 166.27,
+        "e": 166.63
+      },
+      {
+        "w": "dasturi",
+        "s": 166.61,
+        "e": 167.03
+      },
+      {
+        "w": "ishlaydi,",
+        "s": 166.99,
+        "e": 167.37
+      },
+      {
+        "w": "masalan",
+        "s": 167.57,
+        "e": 168.01
+      },
+      {
+        "w": "bash.",
+        "s": 168.27,
+        "e": 168.59
+      }
+    ]
+  },
+  {
+    "id": "L53",
+    "scene": "qobiq",
+    "text": "Qobiq aylana bo‘ylab ishlaydi: taklifni ko‘rsatadi, buyruqni o‘qiydi, uni so‘zlarga ajratadi va dasturni PATH ro‘yxatidagi papkalardan qidiradi.",
+    "show": "Qobiq aylana bo‘ylab ishlaydi: taklifni ko‘rsatadi, buyruqni o‘qiydi, uni so‘zlarga ajratadi va dasturni PATH ro‘yxatidagi papkalardan qidiradi.",
+    "say": "Qobiq aylana bo‘ylab ishlaydi: taklifni ko‘rsatadi, buyruqni o‘qiydi, uni so‘zlarga ajratadi va dasturni pat ro‘yxatidagi papkalardan qidiradi.",
+    "a0": 169.43,
+    "a1": 177.9,
+    "words": [
+      {
+        "w": "Qobiq",
+        "s": 169.43,
+        "e": 169.81
+      },
+      {
+        "w": "aylana",
+        "s": 169.89,
+        "e": 170.27
+      },
+      {
+        "w": "bo‘ylab",
+        "s": 170.23,
+        "e": 170.55
+      },
+      {
+        "w": "ishlaydi:",
+        "s": 170.51,
+        "e": 170.91
+      },
+      {
+        "w": "taklifni",
+        "s": 171.33,
+        "e": 171.81
+      },
+      {
+        "w": "ko‘rsatadi,",
+        "s": 171.79,
+        "e": 172.39
+      },
+      {
+        "w": "buyruqni",
+        "s": 172.68,
+        "e": 173.16
+      },
+      {
+        "w": "o‘qiydi,",
+        "s": 173.16,
+        "e": 173.6
+      },
+      {
+        "w": "uni",
+        "s": 173.92,
+        "e": 174.16
+      },
+      {
+        "w": "so‘zlarga",
+        "s": 174.22,
+        "e": 174.76
+      },
+      {
+        "w": "ajratadi",
+        "s": 174.74,
+        "e": 175.26
+      },
+      {
+        "w": "va",
+        "s": 175.26,
+        "e": 175.4
+      },
+      {
+        "w": "dasturni",
+        "s": 175.42,
+        "e": 175.98
+      },
+      {
+        "w": "pat",
+        "s": 176.02,
+        "e": 176.3
+      },
+      {
+        "w": "ro‘yxatidagi",
+        "s": 176.28,
+        "e": 176.92
+      },
+      {
+        "w": "papkalardan",
+        "s": 176.88,
+        "e": 177.48
+      },
+      {
+        "w": "qidiradi.",
+        "s": 177.46,
+        "e": 177.9
+      }
+    ]
+  },
+  {
+    "id": "L54",
+    "scene": "qobiq",
+    "text": "Topgach, fork bilan o‘zidan nusxa oladi, nusxa exec bilan o‘sha dasturga aylanadi, qobiq esa u tugashini kutadi. So‘ng yana taklif chiqadi.",
+    "show": "Topgach, fork bilan o‘zidan nusxa oladi, nusxa exec bilan o‘sha dasturga aylanadi, qobiq esa u tugashini kutadi. So‘ng yana taklif chiqadi.",
+    "say": "Topgach, fork bilan o‘zidan nusxa oladi, nusxa egzek bilan o‘sha dasturga aylanadi, qobiq esa u tugashini kutadi. So‘ng yana taklif chiqadi.",
+    "a0": 178.52,
+    "a1": 187.26,
+    "words": [
+      {
+        "w": "Topgach,",
+        "s": 178.52,
+        "e": 178.98
+      },
+      {
+        "w": "fork",
+        "s": 179.2,
+        "e": 179.52
+      },
+      {
+        "w": "bilan",
+        "s": 179.5,
+        "e": 179.78
+      },
+      {
+        "w": "o‘zidan",
+        "s": 179.8,
+        "e": 180.18
+      },
+      {
+        "w": "nusxa",
+        "s": 180.14,
+        "e": 180.48
+      },
+      {
+        "w": "oladi,",
+        "s": 180.46,
+        "e": 180.8
+      },
+      {
+        "w": "nusxa",
+        "s": 181.06,
+        "e": 181.4
+      },
+      {
+        "w": "egzek",
+        "s": 181.6,
+        "e": 181.98
+      },
+      {
+        "w": "bilan",
+        "s": 181.94,
+        "e": 182.22
+      },
+      {
+        "w": "o‘sha",
+        "s": 182.24,
+        "e": 182.48
+      },
+      {
+        "w": "dasturga",
+        "s": 182.44,
+        "e": 182.86
+      },
+      {
+        "w": "aylanadi,",
+        "s": 182.82,
+        "e": 183.24
+      },
+      {
+        "w": "qobiq",
+        "s": 183.68,
+        "e": 184.04
+      },
+      {
+        "w": "esa",
+        "s": 184.02,
+        "e": 184.26
+      },
+      {
+        "w": "u",
+        "s": 184.34,
+        "e": 184.44
+      },
+      {
+        "w": "tugashini",
+        "s": 184.44,
+        "e": 184.9
+      },
+      {
+        "w": "kutadi.",
+        "s": 184.86,
+        "e": 185.22
+      },
+      {
+        "w": "So‘ng",
+        "s": 185.92,
+        "e": 186.22
+      },
+      {
+        "w": "yana",
+        "s": 186.32,
+        "e": 186.6
+      },
+      {
+        "w": "taklif",
+        "s": 186.58,
+        "e": 186.94
+      },
+      {
+        "w": "chiqadi.",
+        "s": 186.88,
+        "e": 187.26
+      }
+    ]
+  },
+  {
+    "id": "L55",
+    "scene": "qobiq",
+    "text": "Ikki buyruqni tik chiziq bilan ulasangiz, qobiq ikkita jarayon yaratadi va ularni kernel ichidagi quvur bilan bog‘laydi: birining chiqishi ikkinchisining kirishiga oqadi.",
+    "show": "Ikki buyruqni tik chiziq bilan ulasangiz, qobiq ikkita jarayon yaratadi va ularni kernel ichidagi quvur bilan bog‘laydi: birining chiqishi ikkinchisining kirishiga oqadi.",
+    "say": "Ikki buyruqni tik chiziq bilan ulasangiz, qobiq ikkita jarayon yaratadi va ularni koyrnel ichidagi quvur bilan bog‘laydi: birining chiqishi ikkinchisining kirishiga oqadi.",
+    "a0": 188.11,
+    "a1": 197.07,
+    "words": [
+      {
+        "w": "Ikki",
+        "s": 188.11,
+        "e": 188.39
+      },
+      {
+        "w": "buyruqni",
+        "s": 188.35,
+        "e": 188.81
+      },
+      {
+        "w": "tik",
+        "s": 188.87,
+        "e": 189.13
+      },
+      {
+        "w": "chiziq",
+        "s": 189.11,
+        "e": 189.43
+      },
+      {
+        "w": "bilan",
+        "s": 189.39,
+        "e": 189.65
+      },
+      {
+        "w": "ulasangiz,",
+        "s": 189.63,
+        "e": 190.21
+      },
+      {
+        "w": "qobiq",
+        "s": 190.45,
+        "e": 190.83
+      },
+      {
+        "w": "ikkita",
+        "s": 190.85,
+        "e": 191.13
+      },
+      {
+        "w": "jarayon",
+        "s": 191.09,
+        "e": 191.53
+      },
+      {
+        "w": "yaratadi",
+        "s": 191.49,
+        "e": 191.97
+      },
+      {
+        "w": "va",
+        "s": 191.95,
+        "e": 192.09
+      },
+      {
+        "w": "ularni",
+        "s": 192.13,
+        "e": 192.53
+      },
+      {
+        "w": "koyrnel",
+        "s": 192.53,
+        "e": 192.95
+      },
+      {
+        "w": "ichidagi",
+        "s": 192.91,
+        "e": 193.29
+      },
+      {
+        "w": "quvur",
+        "s": 193.33,
+        "e": 193.67
+      },
+      {
+        "w": "bilan",
+        "s": 193.63,
+        "e": 193.89
+      },
+      {
+        "w": "bog‘laydi:",
+        "s": 193.85,
+        "e": 194.31
+      },
+      {
+        "w": "birining",
+        "s": 194.89,
+        "e": 195.29
+      },
+      {
+        "w": "chiqishi",
+        "s": 195.23,
+        "e": 195.61
+      },
+      {
+        "w": "ikkinchisining",
+        "s": 195.71,
+        "e": 196.37
+      },
+      {
+        "w": "kirishiga",
+        "s": 196.31,
+        "e": 196.75
+      },
+      {
+        "w": "oqadi.",
+        "s": 196.73,
+        "e": 197.07
+      }
+    ]
+  },
+  {
+    "id": "L56",
+    "scene": "qobiq",
+    "text": "Ctrl C bossangiz, kernel ishlayotgan jarayonga signal yuboradi, va u odatda to‘xtaydi.",
+    "show": "Ctrl C bossangiz, kernel ishlayotgan jarayonga signal yuboradi, va u odatda to‘xtaydi.",
+    "say": "Kontrol Si bossangiz, koyrnel ishlayotgan jarayonga signal yuboradi, va u odatda to‘xtaydi.",
+    "a0": 197.85,
+    "a1": 202.86,
+    "words": [
+      {
+        "w": "Kontrol",
+        "s": 197.85,
+        "e": 198.27
+      },
+      {
+        "w": "Si",
+        "s": 198.23,
+        "e": 198.53
+      },
+      {
+        "w": "bossangiz,",
+        "s": 198.47,
+        "e": 199.09
+      },
+      {
+        "w": "koyrnel",
+        "s": 199.15,
+        "e": 199.61
+      },
+      {
+        "w": "ishlayotgan",
+        "s": 199.63,
+        "e": 200.17
+      },
+      {
+        "w": "jarayonga",
+        "s": 200.13,
+        "e": 200.63
+      },
+      {
+        "w": "signal",
+        "s": 200.63,
+        "e": 201.03
+      },
+      {
+        "w": "yuboradi,",
+        "s": 200.97,
+        "e": 201.43
+      },
+      {
+        "w": "va",
+        "s": 201.65,
+        "e": 201.81
+      },
+      {
+        "w": "u",
+        "s": 201.85,
+        "e": 201.95
+      },
+      {
+        "w": "odatda",
+        "s": 202.01,
+        "e": 202.41
+      },
+      {
+        "w": "to‘xtaydi.",
+        "s": 202.37,
+        "e": 202.86
+      }
+    ]
+  },
+  {
+    "id": "L57",
+    "scene": "sayohat",
+    "text": "Endi hammasini bitta sayohatda ko‘ramiz. Siz terminalga cat eslatma.txt deb yozdingiz.",
+    "show": "Endi hammasini bitta sayohatda ko‘ramiz. Siz terminalga cat eslatma.txt deb yozdingiz.",
+    "say": "Endi hammasini bitta sayohatda ko‘ramiz. Siz terminalga ket eslatma nuqta tekst deb yozdingiz.",
+    "a0": 203.78,
+    "a1": 209.92,
+    "words": [
+      {
+        "w": "Endi",
+        "s": 203.78,
+        "e": 204.04
+      },
+      {
+        "w": "hammasini",
+        "s": 204.08,
+        "e": 204.56
+      },
+      {
+        "w": "bitta",
+        "s": 204.58,
+        "e": 204.86
+      },
+      {
+        "w": "sayohatda",
+        "s": 204.82,
+        "e": 205.34
+      },
+      {
+        "w": "ko‘ramiz.",
+        "s": 205.3,
+        "e": 205.76
+      },
+      {
+        "w": "Siz",
+        "s": 206.48,
+        "e": 206.78
+      },
+      {
+        "w": "terminalga",
+        "s": 206.78,
+        "e": 207.38
+      },
+      {
+        "w": "ket",
+        "s": 207.62,
+        "e": 207.92
+      },
+      {
+        "w": "eslatma",
+        "s": 208.12,
+        "e": 208.6
+      },
+      {
+        "w": "nuqta",
+        "s": 208.58,
+        "e": 208.9
+      },
+      {
+        "w": "tekst",
+        "s": 208.92,
+        "e": 209.28
+      },
+      {
+        "w": "deb",
+        "s": 209.24,
+        "e": 209.44
+      },
+      {
+        "w": "yozdingiz.",
+        "s": 209.44,
+        "e": 209.92
+      }
+    ]
+  },
+  {
+    "id": "L58",
+    "scene": "sayohat",
+    "text": "Har tugma — uzilish, drayver, terminal. Enter bosilganda qobiq buyruqni o‘qiydi, cat dasturini topadi, fork va exec qiladi.",
+    "show": "Har tugma — uzilish, drayver, terminal. Enter bosilganda qobiq buyruqni o‘qiydi, cat dasturini topadi, fork va exec qiladi.",
+    "say": "Har tugma — uzilish, drayver, terminal. Enter bosilganda qobiq buyruqni o‘qiydi, ket dasturini topadi, fork va egzek qiladi.",
+    "a0": 210.64,
+    "a1": 219.57,
+    "words": [
+      {
+        "w": "Har",
+        "s": 210.64,
+        "e": 210.9
+      },
+      {
+        "w": "tugma",
+        "s": 210.88,
+        "e": 211.22
+      },
+      {
+        "w": "—",
+        "s": 211.22,
+        "e": 211.56
+      },
+      {
+        "w": "uzilish,",
+        "s": 211.56,
+        "e": 212.04
+      },
+      {
+        "w": "drayver,",
+        "s": 212.24,
+        "e": 212.78
+      },
+      {
+        "w": "terminal.",
+        "s": 212.96,
+        "e": 213.46
+      },
+      {
+        "w": "Enter",
+        "s": 214.34,
+        "e": 214.64
+      },
+      {
+        "w": "bosilganda",
+        "s": 214.62,
+        "e": 215.18
+      },
+      {
+        "w": "qobiq",
+        "s": 215.24,
+        "e": 215.62
+      },
+      {
+        "w": "buyruqni",
+        "s": 215.6,
+        "e": 216.02
+      },
+      {
+        "w": "o‘qiydi,",
+        "s": 215.98,
+        "e": 216.38
+      },
+      {
+        "w": "ket",
+        "s": 216.78,
+        "e": 217.04
+      },
+      {
+        "w": "dasturini",
+        "s": 217.02,
+        "e": 217.55
+      },
+      {
+        "w": "topadi,",
+        "s": 217.51,
+        "e": 217.95
+      },
+      {
+        "w": "fork",
+        "s": 218.27,
+        "e": 218.61
+      },
+      {
+        "w": "va",
+        "s": 218.61,
+        "e": 218.77
+      },
+      {
+        "w": "egzek",
+        "s": 218.89,
+        "e": 219.27
+      },
+      {
+        "w": "qiladi.",
+        "s": 219.23,
+        "e": 219.57
+      }
+    ]
+  },
+  {
+    "id": "L59",
+    "scene": "sayohat",
+    "text": "cat kernelga open chaqiruvini yuboradi. Kernel huquqlarni tekshiradi, fayl tizimidan inode’ni topadi, disk drayveri kerakli bloklarni o‘qiydi.",
+    "show": "cat kernelga open chaqiruvini yuboradi. Kernel huquqlarni tekshiradi, fayl tizimidan inode’ni topadi, disk drayveri kerakli bloklarni o‘qiydi.",
+    "say": "Ket koyrnelga oupen chaqiruvini yuboradi. Koyrnel huquqlarni tekshiradi, fayl tizimidan aynod’ni topadi, disk drayveri kerakli bloklarni o‘qiydi.",
+    "a0": 220.29,
+    "a1": 228.89,
+    "words": [
+      {
+        "w": "Ket",
+        "s": 220.29,
+        "e": 220.57
+      },
+      {
+        "w": "koyrnelga",
+        "s": 220.61,
+        "e": 221.13
+      },
+      {
+        "w": "oupen",
+        "s": 221.21,
+        "e": 221.55
+      },
+      {
+        "w": "chaqiruvini",
+        "s": 221.51,
+        "e": 222.03
+      },
+      {
+        "w": "yuboradi.",
+        "s": 221.99,
+        "e": 222.45
+      },
+      {
+        "w": "Koyrnel",
+        "s": 222.93,
+        "e": 223.35
+      },
+      {
+        "w": "huquqlarni",
+        "s": 223.31,
+        "e": 223.83
+      },
+      {
+        "w": "tekshiradi,",
+        "s": 223.77,
+        "e": 224.33
+      },
+      {
+        "w": "fayl",
+        "s": 224.67,
+        "e": 224.99
+      },
+      {
+        "w": "tizimidan",
+        "s": 224.93,
+        "e": 225.43
+      },
+      {
+        "w": "aynod’ni",
+        "s": 225.53,
+        "e": 226.09
+      },
+      {
+        "w": "topadi,",
+        "s": 226.05,
+        "e": 226.47
+      },
+      {
+        "w": "disk",
+        "s": 226.85,
+        "e": 227.15
+      },
+      {
+        "w": "drayveri",
+        "s": 227.13,
+        "e": 227.65
+      },
+      {
+        "w": "kerakli",
+        "s": 227.63,
+        "e": 228.07
+      },
+      {
+        "w": "bloklarni",
+        "s": 228.05,
+        "e": 228.57
+      },
+      {
+        "w": "o‘qiydi.",
+        "s": 228.53,
+        "e": 228.89
+      }
+    ]
+  },
+  {
+    "id": "L60",
+    "scene": "sayohat",
+    "text": "Ma’lumot read orqali cat xotirasiga keladi, write orqali terminalga ketadi va ekranda matn paydo bo‘ladi. Bularning hammasi ko‘z ochib yumguncha sodir bo‘ldi.",
+    "show": "Ma’lumot read orqali cat xotirasiga keladi, write orqali terminalga ketadi va ekranda matn paydo bo‘ladi. Bularning hammasi ko‘z ochib yumguncha sodir bo‘ldi.",
+    "say": "Ma’lumot rid orqali ket xotirasiga keladi, rayt orqali terminalga ketadi va ekranda matn paydo bo‘ladi. Bularning hammasi ko‘z ochib yumguncha sodir bo‘ldi.",
+    "a0": 229.71,
+    "a1": 238.94,
+    "words": [
+      {
+        "w": "Ma’lumot",
+        "s": 229.71,
+        "e": 230.19
+      },
+      {
+        "w": "rid",
+        "s": 230.31,
+        "e": 230.55
+      },
+      {
+        "w": "orqali",
+        "s": 230.57,
+        "e": 230.95
+      },
+      {
+        "w": "ket",
+        "s": 230.97,
+        "e": 231.21
+      },
+      {
+        "w": "xotirasiga",
+        "s": 231.17,
+        "e": 231.71
+      },
+      {
+        "w": "keladi,",
+        "s": 231.67,
+        "e": 232.07
+      },
+      {
+        "w": "rayt",
+        "s": 232.52,
+        "e": 232.8
+      },
+      {
+        "w": "orqali",
+        "s": 232.78,
+        "e": 233.14
+      },
+      {
+        "w": "terminalga",
+        "s": 233.14,
+        "e": 233.7
+      },
+      {
+        "w": "ketadi",
+        "s": 233.66,
+        "e": 234.04
+      },
+      {
+        "w": "va",
+        "s": 234.26,
+        "e": 234.4
+      },
+      {
+        "w": "ekranda",
+        "s": 234.48,
+        "e": 234.9
+      },
+      {
+        "w": "matn",
+        "s": 234.9,
+        "e": 235.24
+      },
+      {
+        "w": "paydo",
+        "s": 235.2,
+        "e": 235.5
+      },
+      {
+        "w": "bo‘ladi.",
+        "s": 235.48,
+        "e": 235.82
+      },
+      {
+        "w": "Bularning",
+        "s": 236.46,
+        "e": 236.94
+      },
+      {
+        "w": "hammasi",
+        "s": 236.92,
+        "e": 237.46
+      },
+      {
+        "w": "ko‘z",
+        "s": 237.5,
+        "e": 237.76
+      },
+      {
+        "w": "ochib",
+        "s": 237.76,
+        "e": 238.02
+      },
+      {
+        "w": "yumguncha",
+        "s": 237.98,
+        "e": 238.4
+      },
+      {
+        "w": "sodir",
+        "s": 238.36,
+        "e": 238.68
+      },
+      {
+        "w": "bo‘ldi.",
+        "s": 238.64,
+        "e": 238.94
+      }
+    ]
+  },
+  {
+    "id": "L61",
+    "scene": "xulosa",
+    "text": "Linux bugun deyarli hamma joyda: serverlarda, Android telefonlarda, routerlarda, superkompyuterlarda.",
+    "show": "Linux bugun deyarli hamma joyda: serverlarda, Android telefonlarda, routerlarda, superkompyuterlarda.",
+    "say": "Linuks bugun deyarli hamma joyda: serverlarda, Android telefonlarda, routerlarda, superkompyuterlarda.",
+    "a0": 239.92,
+    "a1": 246.59,
+    "words": [
+      {
+        "w": "Linuks",
+        "s": 239.92,
+        "e": 240.24
+      },
+      {
+        "w": "bugun",
+        "s": 240.34,
+        "e": 240.64
+      },
+      {
+        "w": "deyarli",
+        "s": 240.6,
+        "e": 241.0
+      },
+      {
+        "w": "hamma",
+        "s": 241.0,
+        "e": 241.3
+      },
+      {
+        "w": "joyda:",
+        "s": 241.26,
+        "e": 241.58
+      },
+      {
+        "w": "serverlarda,",
+        "s": 242.04,
+        "e": 242.72
+      },
+      {
+        "w": "Android",
+        "s": 243.02,
+        "e": 243.5
+      },
+      {
+        "w": "telefonlarda,",
+        "s": 243.44,
+        "e": 244.1
+      },
+      {
+        "w": "routerlarda,",
+        "s": 244.42,
+        "e": 245.16
+      },
+      {
+        "w": "superkompyuterlarda.",
+        "s": 245.44,
+        "e": 246.59
+      }
+    ]
+  },
+  {
+    "id": "L62",
+    "scene": "xulosa",
+    "text": "Endi siz uning ichida nima bo‘layotganini bilasiz: kernel taqsimlaydi va himoya qiladi, systemd boshqaradi, qobiq esa siz bilan gaplashadi.",
+    "show": "Endi siz uning ichida nima bo‘layotganini bilasiz: kernel taqsimlaydi va himoya qiladi, systemd boshqaradi, qobiq esa siz bilan gaplashadi.",
+    "say": "Endi siz uning ichida nima bo‘layotganini bilasiz: koyrnel taqsimlaydi va himoya qiladi, sistem-di boshqaradi, qobiq esa siz bilan gaplashadi.",
+    "a0": 247.25,
+    "a1": 256.75,
+    "words": [
+      {
+        "w": "Endi",
+        "s": 247.25,
+        "e": 247.53
+      },
+      {
+        "w": "siz",
+        "s": 247.57,
+        "e": 247.81
+      },
+      {
+        "w": "uning",
+        "s": 247.79,
+        "e": 248.09
+      },
+      {
+        "w": "ichida",
+        "s": 248.07,
+        "e": 248.39
+      },
+      {
+        "w": "nima",
+        "s": 248.39,
+        "e": 248.63
+      },
+      {
+        "w": "bo‘layotganini",
+        "s": 248.61,
+        "e": 249.33
+      },
+      {
+        "w": "bilasiz:",
+        "s": 249.29,
+        "e": 249.77
+      },
+      {
+        "w": "koyrnel",
+        "s": 250.47,
+        "e": 250.93
+      },
+      {
+        "w": "taqsimlaydi",
+        "s": 250.91,
+        "e": 251.65
+      },
+      {
+        "w": "va",
+        "s": 251.65,
+        "e": 251.81
+      },
+      {
+        "w": "himoya",
+        "s": 251.89,
+        "e": 252.29
+      },
+      {
+        "w": "qiladi,",
+        "s": 252.27,
+        "e": 252.63
+      },
+      {
+        "w": "sistem-di",
+        "s": 253.27,
+        "e": 253.85
+      },
+      {
+        "w": "boshqaradi,",
+        "s": 253.85,
+        "e": 254.43
+      },
+      {
+        "w": "qobiq",
+        "s": 254.85,
+        "e": 255.19
+      },
+      {
+        "w": "esa",
+        "s": 255.19,
+        "e": 255.45
+      },
+      {
+        "w": "siz",
+        "s": 255.77,
+        "e": 255.99
+      },
+      {
+        "w": "bilan",
+        "s": 255.95,
+        "e": 256.21
+      },
+      {
+        "w": "gaplashadi.",
+        "s": 256.17,
+        "e": 256.75
+      }
+    ]
+  },
+  {
+    "id": "L63",
+    "scene": "xulosa",
+    "text": "Amalda sinab ko‘rish uchun — docs.kamgapir.uz saytidagi Linux qo‘llanmasi.",
+    "show": "Amalda sinab ko‘rish uchun — docs.kamgapir.uz saytidagi Linux qo‘llanmasi.",
+    "say": "Amalda sinab ko‘rish uchun — doks nuqta kamgapir nuqta uz saytidagi Linuks qo‘llanmasi.",
+    "a0": 257.81,
+    "a1": 263.88,
+    "words": [
+      {
+        "w": "Amalda",
+        "s": 257.81,
+        "e": 258.18
+      },
+      {
+        "w": "sinab",
+        "s": 258.16,
+        "e": 258.46
+      },
+      {
+        "w": "ko‘rish",
+        "s": 258.42,
+        "e": 258.76
+      },
+      {
+        "w": "uchun",
+        "s": 258.72,
+        "e": 259.0
+      },
+      {
+        "w": "—",
+        "s": 259.0,
+        "e": 259.35
+      },
+      {
+        "w": "doks",
+        "s": 259.46,
+        "e": 259.84
+      },
+      {
+        "w": "nuqta",
+        "s": 259.82,
+        "e": 260.22
+      },
+      {
+        "w": "kamgapir",
+        "s": 260.4,
+        "e": 261.0
+      },
+      {
+        "w": "nuqta",
+        "s": 261.0,
+        "e": 261.36
+      },
+      {
+        "w": "uz",
+        "s": 261.44,
+        "e": 261.66
+      },
+      {
+        "w": "saytidagi",
+        "s": 261.86,
+        "e": 262.46
+      },
+      {
+        "w": "Linuks",
+        "s": 262.82,
+        "e": 263.28
+      },
+      {
+        "w": "qo‘llanmasi.",
+        "s": 263.26,
+        "e": 263.88
+      }
+    ]
+  }
+]

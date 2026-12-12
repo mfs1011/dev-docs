@@ -47,6 +47,8 @@ video/*/*/voice/*.wav
 video/*/*/*.mp4
 video/*/*/*.png
 video/*/*/*.jpg
+# TTS qismlari (video/<nom>/parts/<qism>/voice/raw.wav)
+video/*/parts/**/*.wav
 
 # Git trenajori: rootfs yig'ish oralig'i va sinov skrinshotlari
 trenajor/build/
