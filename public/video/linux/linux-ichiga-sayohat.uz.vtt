@@ -1,0 +1,316 @@
+WEBVTT
+
+1
+00:01.300 --> 00:06.910
+Kompyuterni yoqdingiz. Brauzer, musiqa,
+terminal — hammasi bir vaqtda ishlayapti.
+
+2
+00:07.600 --> 00:16.840
+Lekin protsessor yadrolari sanoqli, operativ xotira bitta, disk
+bitta. Shuncha dastur ularni qanday bo‘lishadi? Kim navbat beradi?
+
+3
+00:18.150 --> 00:27.850
+Javob — operatsion tizim. Bugun Linux misolida uning ichiga kiramiz: avval
+tepadan umumiy rasmni ko‘ramiz, keyin har bir qismga birma-bir sho‘ng‘iymiz.
+
+4
+00:31.560 --> 00:39.810
+Avval operatsion tizim yo‘q dunyoni tasavvur qiling. Har dastur
+diskka, ekranga, tarmoqqa o‘zi to‘g‘ridan-to‘g‘ri murojaat qiladi.
+
+5
+00:40.840 --> 00:51.560
+Ikki dastur bir paytda diskka yozsa, fayllar aralashib ketadi. Bitta dastur xato qilsa,
+butun kompyuter qotadi. Har dastur har bir qurilma modelini alohida bilishi kerak bo‘ladi.
+
+6
+00:53.450 --> 01:00.700
+Operatsion tizim shu tartibsizlikni yo‘q qiladi. U dasturlar
+bilan apparat orasida turadi va uchta asosiy ishni bajaradi.
+
+7
+01:01.580 --> 01:06.710
+Birinchi: resurslarni taqsimlaydi —
+protsessor vaqtini, xotirani, diskni.
+
+8
+01:08.160 --> 01:16.570
+Ikkinchi: apparatni oddiy qilib ko‘rsatadi. Disk o‘rniga — fayl,
+protsessor o‘rniga — jarayon, tarmoq kartasi o‘rniga — soket.
+
+9
+01:18.640 --> 01:24.820
+Uchinchi: himoya qiladi. Dasturlar bir-birining
+xotirasiga va fayllariga ruxsatsiz tega olmaydi.
+
+10
+01:28.590 --> 01:39.330
+Linux aslida kernel, ya’ni yadro. Uni 1991-yilda Linus Torvalds yozishni
+boshlagan. Kernel — operatsion tizimning markazi va eng huquqli qismi.
+
+11
+01:41.340 --> 01:52.310
+Kernel ustiga kutubxonalar, buyruqlar, servislar va dastur o‘rnatuvchi qo‘shilsa,
+tayyor tizim chiqadi. Uni distributiv deyiladi: Debian, Ubuntu, Fedora, Arch.
+
+12
+01:54.170 --> 02:04.340
+Tepadan qarasak, Linux tizimi uch halqadan iborat: markazda apparat, uning atrofida
+kernel, tashqarida esa foydalanuvchi maydoni — dasturlaringiz yashaydigan joy.
+
+13
+02:08.050 --> 02:17.210
+Protsessor ikki rejimda ishlay oladi. Kernel to‘liq huquqli rejimda ishlaydi va
+apparatga to‘g‘ridan-to‘g‘ri tega oladi. Oddiy dasturlar esa cheklangan rejimda.
+
+14
+02:18.540 --> 02:26.410
+Shuning uchun dastur faylni o‘qimoqchi bo‘lsa, diskka o‘zi bormaydi.
+U kernelga so‘rov yuboradi. Bu so‘rov tizim chaqiruvi deyiladi.
+
+15
+02:27.300 --> 02:40.720
+Masalan: open — faylni och, read — o‘qi, write — yoz. Kernel so‘rovni tekshiradi,
+ishni o‘zi bajaradi va natijani qaytaradi. Dastur bilan apparat orasidagi eshik — shu.
+
+16
+02:44.890 --> 02:56.550
+Endi kernelning ichiga kiramiz. Unda bir nechta bo‘lim bor: jarayonlar,
+rejalashtiruvchi, xotira, fayl tizimi, qurilma drayverlari, tarmoq va xavfsizlik.
+
+17
+02:57.920 --> 03:03.170
+Har bo‘lim o‘z ishini qiladi va boshqalari bilan
+doim gaplashib turadi. Birma-bir ko‘ramiz.
+
+18
+03:06.630 --> 03:18.300
+Jarayon — ishga tushgan dastur. Dastur diskda yotgan oddiy fayl. Uni ishga
+tushirsangiz, kernel unga xotira ajratadi, raqam beradi — PID — va jarayon yaratadi.
+
+19
+03:19.630 --> 03:25.170
+Bitta dasturdan bir nechta jarayon bo‘lishi mumkin:
+uchta terminal oynasi — uchta alohida jarayon.
+
+20
+03:26.680 --> 03:34.610
+Yangi jarayon fork bilan tug‘iladi: ota jarayon o‘zidan nusxa
+oladi. Keyin exec bilan bu nusxa ichiga boshqa dastur yuklanadi.
+
+21
+03:36.260 --> 03:43.380
+Shu tariqa hamma jarayonlar bitta daraxtga yig‘iladi.
+Daraxtning ildizi — birinchi jarayon, PID 1.
+
+22
+03:48.010 --> 03:56.880
+Jarayonlar yuzlab, protsessor yadrolari esa bir nechta. Rejalashtiruvchi
+har jarayonga navbat bilan juda qisqa vaqt beradi — millisekundlar.
+
+23
+03:58.030 --> 04:07.350
+Vaqt tugasa, jarayon to‘xtatiladi, uning holati saqlanadi va navbat keyingisiga o‘tadi.
+Bu almashinuv shunchalik tezki, bizga hammasi bir vaqtda ishlayotgandek ko‘rinadi.
+
+24
+04:09.360 --> 04:16.860
+Diskdan yoki klaviaturadan javob kutayotgan jarayon esa uxlaydi
+va navbat egallamaydi. Javob kelganda kernel uni uyg‘otadi.
+
+25
+04:20.950 --> 04:27.580
+Xotira. Har jarayon o‘zini katta va toza xotiraning
+yagona egasi deb o‘ylaydi. Bu — virtual xotira.
+
+26
+04:28.830 --> 04:39.550
+Aslida kernel xotirani sahifalarga bo‘ladi. Sahifa hajmi protsessorga bog‘liq, ko‘p kompyuterlarda
+to‘rt kilobayt. Kernel jarayon sahifalarini haqiqiy xotiraning bo‘sh joylariga joylaydi.
+
+27
+04:40.880 --> 04:49.530
+Qaysi sahifa qayerda turgani sahifa jadvalida yoziladi. Protsessor
+ichidagi MMU har murojaatda manzilni shu jadval bo‘yicha tarjima qiladi.
+
+28
+04:50.420 --> 04:57.060
+Shuning uchun bir jarayon boshqasining xotirasini ko‘ra
+olmaydi: uning jadvalida begona sahifalar umuman yo‘q.
+
+29
+04:58.590 --> 05:06.060
+Xotira to‘lib qolsa, kernel kam ishlatilgan sahifalarni
+diskdagi swap maydoniga vaqtincha chiqarib qo‘yadi.
+
+30
+05:10.010 --> 05:21.070
+Fayl tizimi. Linuxda hamma narsa bitta daraxtda turadi, uning ildizi —
+slesh belgisi. Disk ham, fleshka ham shu daraxtning bir shoxiga ulanadi.
+
+31
+05:22.560 --> 05:30.720
+Ichkariga qaraymiz. Papka aslida jadval: fayl
+nomi va raqam. Bu raqam inode’ni ko‘rsatadi.
+
+32
+05:32.170 --> 05:43.460
+Inode’da faylning egasi, ruxsatlari, hajmi va ma’lumot diskning qaysi
+bloklarida yotgani yozilgan. Fayl nomi esa inode’da emas, papkada turadi.
+
+33
+05:45.570 --> 05:59.570
+Disklar har xil formatda bo‘ladi: ext4, FAT, XFS. Kernel ularni virtual fayl
+tizimi orqali bir xil ko‘rsatadi. Dastur uchun hammasi oddiy open, read va write.
+
+34
+06:01.560 --> 06:14.120
+Linuxning mashhur g‘oyasi: deyarli hamma narsa fayl. Qurilmalar slesh dev papkasida,
+kernel haqidagi jonli ma’lumot esa slesh prok papkasida fayl bo‘lib turadi.
+
+35
+06:17.530 --> 06:26.950
+Huquqlar. Linuxda har bir foydalanuvchining raqami bor — UID.
+Jarayon kim nomidan ishga tushgan bo‘lsa, o‘sha raqamni olib yuradi.
+
+36
+06:28.300 --> 06:39.550
+Har faylning egasi, guruhi va to‘qqizta ruxsat belgisi bor: egasi uchun,
+guruh uchun va boshqalar uchun — o‘qish, yozish, ishga tushirish: r, w, x.
+
+37
+06:41.860 --> 06:53.220
+Jarayon faylni ochmoqchi bo‘lganda kernel tekshiradi. Jarayon fayl egasimi? Unda faqat
+egasining belgilariga qaraydi. Guruhdanmi? Guruh belgilariga. Aks holda — boshqalarnikiga.
+
+38
+06:55.230 --> 07:02.550
+Kerakli belgi yo‘q bo‘lsa, kernel rad etadi: ruxsat yo‘q.
+Papkada esa x belgisi ichiga kirish huquqini bildiradi.
+
+39
+07:04.260 --> 07:15.610
+root, ya’ni nol raqamli foydalanuvchi, bu tekshiruvlardan o‘tib ketadi. Faqat dasturni ishga tushirish
+uchun faylda kamida bitta x bo‘lishi shart. Shuning uchun root bilan ehtiyot bo‘lib ishlanadi.
+
+40
+07:19.790 --> 07:28.680
+Qurilma drayverlari. Drayver — kernelning muayyan qurilma tilini
+biladigan qismi: klaviatura, disk, tarmoq kartasi, videokarta.
+
+41
+07:29.830 --> 07:37.370
+Tugmani bosganingizda qurilma protsessorga uzilish signalini yuboradi.
+Protsessor qilayotgan ishini bir lahza to‘xtatib, kernelga beradi.
+
+42
+07:38.740 --> 07:46.270
+Drayver bosilgan tugmani o‘qiydi, kernel esa uni kutayotgan
+dasturga yetkazadi. Keyin protsessor to‘xtagan joyidan davom etadi.
+
+43
+07:50.120 --> 07:56.140
+Tarmoq. Dastur uchun tarmoq ham faylga
+o‘xshaydi: u soket ochadi va unga yozadi.
+
+44
+07:57.270 --> 08:08.560
+Kernel ma’lumotni paketlarga bo‘ladi, har biriga manzil va port yozadi, drayver esa tarmoq
+kartasi orqali jo‘natadi. Kelgan paketni kernel portiga qarab kerakli jarayonga yetkazadi.
+
+45
+08:12.990 --> 08:24.350
+Endi kompyuter qanday yonishini ko‘raylik. Tok berilganda avval anakartadagi dastur
+— UEFI yoki BIOS — apparatni tekshiradi va yuklovchini topadi, masalan GRUB.
+
+46
+08:25.720 --> 08:34.620
+GRUB kernelni xotiraga yuklaydi. Kernel apparatni sozlaydi, drayverlarni
+ishga tushiradi, ildiz fayl tizimini ulaydi va birinchi jarayonni boshlaydi.
+
+47
+08:36.190 --> 08:40.100
+Bugungi distributivlarning ko‘pchiligida
+bu birinchi jarayon — systemd.
+
+48
+08:43.090 --> 08:51.970
+systemd — PID 1, hamma jarayonlarning boshlig‘i. Uning ishi — qolgan
+hamma narsani to‘g‘ri tartibda ishga tushirish va kuzatib turish.
+
+49
+08:53.220 --> 09:06.120
+U har narsani unit deb ataydi: servis, taymer, soket, ulanish nuqtasi. Har unitda u nimaga
+bog‘liqligi yoziladi: masalan, veb-server tarmoq tayyor bo‘lgandan keyin ishga tushadi.
+
+50
+09:07.810 --> 09:15.400
+systemd bog‘liqliklar xaritasini tuzadi va bir-biriga bog‘liq
+bo‘lmagan unitlarni parallel yoqadi. Shuning uchun tizim tez yonadi.
+
+51
+09:17.190 --> 09:26.430
+Servis yiqilsa, systemd buni darhol sezadi va sozlamaga ko‘ra qayta ishga
+tushiradi. Hamma servislarning loglarini esa jurnal bir joyga yig‘adi.
+
+52
+09:29.920 --> 09:37.370
+Va nihoyat, qobiq. Terminal — bu shunchaki oyna.
+Uning ichida qobiq dasturi ishlaydi, masalan bash.
+
+53
+09:38.760 --> 09:47.680
+Qobiq aylana bo‘ylab ishlaydi: taklifni ko‘rsatadi, buyruqni o‘qiydi, uni
+so‘zlarga ajratadi va dasturni PATH ro‘yxatidagi papkalardan qidiradi.
+
+54
+09:49.250 --> 09:58.440
+Topgach, fork bilan o‘zidan nusxa oladi, nusxa exec bilan o‘sha dasturga
+aylanadi, qobiq esa u tugashini kutadi. So‘ng yana taklif chiqadi.
+
+55
+10:00.440 --> 10:09.850
+Ikki buyruqni tik chiziq bilan ulasangiz, qobiq ikkita jarayon yaratadi va ularni kernel
+ichidagi quvur bilan bog‘laydi: birining chiqishi ikkinchisining kirishiga oqadi.
+
+56
+10:11.780 --> 10:17.240
+Ctrl C bossangiz, kernel ishlayotgan jarayonga
+signal yuboradi, va u odatda to‘xtaydi.
+
+57
+10:20.910 --> 10:27.500
+Endi hammasini bitta sayohatda ko‘ramiz. Siz
+terminalga cat eslatma.txt deb yozdingiz.
+
+58
+10:28.770 --> 10:38.150
+Har tugma — uzilish, drayver, terminal. Enter bosilganda qobiq
+buyruqni o‘qiydi, cat dasturini topadi, fork va exec qiladi.
+
+59
+10:39.620 --> 10:48.670
+cat kernelga open chaqiruvini yuboradi. Kernel huquqlarni tekshiradi,
+fayl tizimidan inode’ni topadi, disk drayveri kerakli bloklarni o‘qiydi.
+
+60
+10:50.240 --> 10:59.920
+Ma’lumot read orqali cat xotirasiga keladi, write orqali terminalga ketadi va
+ekranda matn paydo bo‘ladi. Bularning hammasi ko‘z ochib yumguncha sodir bo‘ldi.
+
+61
+11:03.650 --> 11:10.770
+Linux bugun deyarli hamma joyda: serverlarda, Android
+telefonlarda, routerlarda, superkompyuterlarda.
+
+62
+11:12.180 --> 11:22.130
+Endi siz uning ichida nima bo‘layotganini bilasiz: kernel taqsimlaydi
+va himoya qiladi, systemd boshqaradi, qobiq esa siz bilan gaplashadi.
+
+63
+11:23.740 --> 11:30.260
+Amalda sinab ko‘rish uchun — docs.kamgapir.uz
+saytidagi Linux qo‘llanmasi.

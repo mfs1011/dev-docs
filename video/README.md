@@ -35,6 +35,20 @@ Stilistika har xil bo'lsa-da, quyidagi texnik va vizual aniqlik talablari **barc
    - `audit-suite.mjs` faqat xatolik va ekran toshishini tekshiradi, lekin **ikkita element bir-birining ustiga chizilishini (visual overlap) aniqlay olmaydi**.
    - Shu sababli har sahnaning asosiy vaqtlaridan `node stills.mjs` orqali kadrlar olinishi va **inson/model tomonidan vizual ko'rib chiqilishi majburiydir**. 0 ta vizual to'qnashuv tasdiqlanmasdan video render qilish yoki PR ochish taqiqlanadi.
 
+6. **Aniq joylashuv (Precise Layout) — avtomatik audit bilan**:
+   Kelib chiqishi: Linux videosining birinchi versiyasida "ishlayapti" yozuvi noutbukka yopishib qolgan, kichik terminalda `$` taklifi oynadan tashqariga chiqqan edi — kadrlarni ko'zda ko'rishda o'tib ketgan. Shuning uchun quyidagilar raqam bilan belgilanadi va dastur tekshiradi:
+   - **Ramka tashqarisidagi yozuv** (yorliq, izoh, "ishlayapti" kabi holat) eng yaqin ramka/tasvir chegarasidan kamida **16 px** uzoqda turadi. Tasvir (noutbuk, server, karta) atrofida yozuv uchun joy oldindan rejalanadi: yozuv tasvirning *ostiga* yoki *yoniga* qo'yiladi, ustiga emas.
+   - **Ramka ichidagi yozuv** chetidan kamida **8 px** ichkarida turadi; ramka chizig'ini kesib o'tmaydi.
+   - **Ramkalar** bir-birini qisman qoplamaydi va orasida kamida **12 px** bo'ladi (ataylab ustiga qo'yilgan nishon — `badge`).
+   - **Terminal balandligi mazmunidan hisoblanadi**: `qatorlar soni × qator balandligi + sarlavha + 2 × ichki chekka`. Bo'sh terminal ham kamida 1 qatorga ega; kutayotgan `$` taklifi va kursor faqat bo'sh qator bor bo'lsa, oyna *ichida* chiziladi. Terminal enini eng uzun qatorga qarab tanlanadi (`OVERFLOWS` tekshiradi).
+   - **Xavfsiz hudud**: hamma yozuv va ramka `x 40–1880, y 40–930` ichida; pastki ~150 px subtitr uchun bo'sh.
+   - Harakatdagi (uchayotgan, so'nayotgan) elementlar va o'tish effektlari auditdan chiqariladi (`LAYOUT.mute`), lekin ularning **oxirgi turgan joyi** qoidalarga bo'ysunadi.
+
+   Vosita: `video/layout-audit.js` (qoidalar) va `video/layout.mjs` (butun videoni 0.25 s qadam bilan tekshiradi). Ulash:
+   - `index.html` — `anim.js` dan oldin `<script src="../layout-audit.js"></script>`;
+   - `anim.js` — `text()` har yozuvni `LAYOUT.add(ctx, 'text', …measureText chegarasi…)`, ramka chizadigan har yordamchi (`box`, `terminal`, `label`, qurilmalar) `LAYOUT.add(ctx, 'box', …)` bilan ro'yxatga oladi (namuna: `linux-os/engine.js` — `text()`, `pill()`);
+   - tekshirish: `node ../layout.mjs .` (video papkasi ichidan). Natija `buzilishlar: 0` bo'lmaguncha kadrlar ko'rigi va render boshlanmaydi. Buzilish vaqti va ikkala element nomi bilan chiqadi.
+
 Har papka — bitta video. Tayyor fayl `public/video/<kitob>/` ga qo'yiladi va bobga `<figure class="video">` bilan qo'shiladi (namuna: `content/git/README.md`).
 
 Tuzilishi (`git-umumiy/`):
